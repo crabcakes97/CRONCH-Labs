@@ -1,3 +1,7 @@
+![CRONCH Labs](https://github.com/crabcakes97/CRONCH-Labs/blob/main/assets/cronch-labs.png?raw=true)
+
+> **The psychological enrichment of CRONCH is immeasurable.**
+
 # CRONCH Labs 🐔🧪
 
 **Independent Android R&D | 独立 Android 研发**
